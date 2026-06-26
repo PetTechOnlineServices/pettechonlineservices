@@ -3,6 +3,14 @@
 require_once '../../includes/config.php';
 require_once '../../includes/auth.php';
 
+require_once '../../includes/permissions.php';
+if(
+!hasPermission('users.activate')
+)
+{
+die('Access Denied');
+}
+
 /*
 |--------------------------------------------------------------------------
 | ADMIN ONLY
