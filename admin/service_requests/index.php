@@ -290,13 +290,13 @@ id="requestTable">
 
 <td>#<?= $row['id']; ?></td>
 
-<td><?= htmlspecialchars($row['customer_name']); ?></td>
+<td><?= htmlspecialchars($row['customer_name']  ?? 'N/A') ; ?></td>
 
-<td><?= htmlspecialchars($row['customer_phone']); ?></td>
+<td><?= htmlspecialchars($row['customer_phone']  ?? 'N/A'); ?></td>
 
-<td><?= htmlspecialchars($row['service_name']); ?></td>
+<td><?= htmlspecialchars($row['service_name']  ?? 'N/A'); ?></td>
 
-<td><?= htmlspecialchars($row['request_title']); ?></td>
+<td><?= htmlspecialchars($row['request_title']  ?? 'N/A'); ?></td>
 
 <td>KES <?= number_format($row['amount'],2); ?></td>
 
@@ -304,7 +304,7 @@ id="requestTable">
 
 <span class="badge bg-dark">
 
-<?= $row['priority']; ?>
+<?= $row['priority']  ?? 'N/A'; ?>
 
 </span>
 

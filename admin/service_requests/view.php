@@ -21,7 +21,9 @@ SELECT
 
 sr.*,
 s.service_name,
-u.full_name AS assigned_staff
+u.first_name AS assigned_staff,
+
+u.last_name AS assigned_staff
 
 FROM service_requests sr
 
@@ -168,7 +170,9 @@ body{
 
 <body>
 
-<?php include '../side_dashboard.php'; ?>
+<?php include '../admin_sidebar.php';
+include '../topbar.php'
+?>
 
 <div class="main-content">
 

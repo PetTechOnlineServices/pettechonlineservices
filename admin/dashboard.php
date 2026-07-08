@@ -169,11 +169,13 @@ margin-left:0;
 if($_SESSION['role_name'] == 'Admin')
 {
     include 'admin_sidebar.php';
+   
 }
 else if($_SESSION['role_name'] == 'Customer')
 {
     include '../includes/customer_sidebar.php';
 }
+ include 'topbar.php';
 ?>
 <!-- MAIN -->
 
@@ -181,32 +183,6 @@ else if($_SESSION['role_name'] == 'Customer')
 
 <!-- TOPBAR -->
 
-<div class="topbar d-flex justify-content-between align-items-center">
-
-<div>
-
-<button
-class="btn btn-primary d-lg-none"
-onclick="toggleSidebar()">
-
-<i class="fas fa-bars"></i>
-
-</button>
-
-</div>
-
-<div>
-
-Welcome,
-<strong>
-
-<?php echo $adminName; ?>
-
-</strong>
-
-</div>
-
-</div>
 
 <!-- STATISTICS -->
 

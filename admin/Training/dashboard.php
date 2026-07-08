@@ -126,6 +126,12 @@ grid-template-columns:1fr;
 <div class="main">
 
 <div class="topbar">
+    <button class="btn btn-primary d-lg-none sidebar-toggle"
+onclick="toggleSidebar()">
+
+<i class="fas fa-bars"></i>
+
+</button>
     <h2>
         <i class="fas fa-graduation-cap"></i>
         Training Management Dashboard

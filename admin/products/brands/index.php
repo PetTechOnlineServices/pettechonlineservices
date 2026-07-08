@@ -70,7 +70,12 @@ margin-left:0;
 <div class="main-content">
 
 <div class="d-flex justify-content-between mb-4">
+<button class="btn btn-primary d-lg-none sidebar-toggle"
+onclick="toggleSidebar()">
 
+<i class="fas fa-bars"></i>
+
+</button>
 <h2>
 
 <i class="fas fa-copyright"></i>
